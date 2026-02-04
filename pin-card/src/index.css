@@ -1,0 +1,152 @@
+*{
+  margin: 0;
+  padding: 0;
+  
+  color: rgb(255, 255, 255);
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+html,body{
+  width: 100%;
+  background-image: linear-gradient(rgb(83, 1, 1), rgb(0, 0, 0));
+  background-size: cover;
+}
+
+.main{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card{
+  height: 38vh;
+  width: 30vh;
+   background-image: linear-gradient(rgb(85, 31, 31), rgb(0, 0, 0));
+  margin: 20px 20px;
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 2rem;
+}
+/* .SHARE{
+  position: relative;
+  height: 3vh;
+  margin: 10px;
+}
+
+.share{
+  position: absolute;
+  height: 3vh;
+  width: 3vh;
+  right: 0;
+  background-image: url("data:image/png;base64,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");
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+} */
+
+
+.profile{
+  margin: 0 10px;
+  height: 25vh;
+  position: relative;
+}
+
+.icon{
+  /* position: absolute; */
+  height: 15vh;
+  width: 15vh;
+  left: 0;
+  background-size: cover;
+  border-radius: 50%;
+}
+
+h1{
+  margin-top: 10px;
+  font-size: 2rem;
+  text-align: left;
+  margin-left: 10px;
+}
+
+h2{
+  font-size: 1rem;
+  color:rgb(54, 53, 53);
+  background-color: rgb(235, 186, 122);
+  font-weight: lighter;
+  text-align: center;
+  height: fit-content;
+  width: 15vh;
+  padding: 2px;
+  border-radius: 50px;
+  margin-left: 5px;
+  margin-top: 5px;
+  border: 1px solid rgb(255, 255, 255);
+  opacity: 50%;
+}
+
+.sec{
+  height: 5vh;
+  /* background-color: aquamarine; */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 10px;
+  gap: 20px;
+}
+
+.rating{
+  height: fit-content;
+  width: 33%;
+  text-align: center;
+  font-size: 1.1rem;
+  /* background-color: bisque; */
+  border-right: 1px solid white;
+}
+
+.earn{
+  height: fit-content;
+  width: 33%;
+  text-align: center;
+  font-size: 1.1rem;
+  /* background-color:blue */
+}
+
+.rate{
+  height: fit-content;
+  width: 33%;
+  font-size: 1.1rem;
+  text-align: center;
+  /* background-color:burlywood */
+  border-left: 1px solid white
+}
+
+.footer{
+  height: 45px;
+  /* background-color: aqua; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:10px
+}
+
+.touch{
+  font-size: 1.5rem;
+  color:rgb(255, 255, 255);
+  background-color: rgb(80, 26, 26);
+  font-weight:normal;
+  text-align: center;
+  height: fit-content;
+  width: 20vh;
+  border-radius: 50px;
+  padding: 5px;
+  margin-left: 10px;
+   border: 1px solid white;
+}
+
+.mark{
+  height: 4vh;
+  width: 4vh;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBG7-xOY56mZPpGoZowKqU-W2LOppJN5UEjQ&s");
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+  
+}
